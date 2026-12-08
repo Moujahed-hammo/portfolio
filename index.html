@@ -5,434 +5,223 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Moujahed Hammo | Web Project Developer</title>
 <style>
-
-    :root {
-
-      --bg: #0b0f17;
-
-      --card: #131a26;
-
-      --card-hover: #182233;
-
-      --text: #f3f6fb;
-
-      --muted: #9aa7bd;
-
-      --accent: #38bdf8;
-
-      --accent-2: #22c55e;
-
-      --border: rgba(255, 255, 255, 0.08);
-
-    }
-
-    * {
-
-      box-sizing: border-box;
-
-      margin: 0;
-
-      padding: 0;
-
-    }
-
-    body {
-
-      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
-
-      background: var(--bg);
-
-      color: var(--text);
-
-      line-height: 1.7;
-
-      padding-bottom: 60px;
-
-    }
-
-    a {
-
-      color: inherit;
-
-      text-decoration: none;
-
-    }
-
-    .container {
-
-      max-width: 1050px;
-
-      margin: 0 auto;
-
-      padding: 0 20px;
-
-    }
-
-    header {
-
-      border-bottom: 1px solid var(--border);
-
-      padding: 18px 0;
-
-      position: sticky;
-
-      top: 0;
-
-      background: rgba(11, 15, 23, 0.9);
-
-      backdrop-filter: blur(10px);
-
-      z-index: 10;
-
-    }
-
-    .nav {
-
-      display: flex;
-
-      justify-content: space-between;
-
-      align-items: center;
-
-      gap: 12px;
-
-      flex-wrap: wrap;
-
-    }
-
-    .brand {
-
-      font-weight: 700;
-
-      font-size: 1.1rem;
-
-      letter-spacing: 0.3px;
-
-    }
-
-    .nav-links {
-
-      display: flex;
-
-      align-items: center;
-
-      gap: 18px;
-
-      font-size: 0.95rem;
-
-      color: var(--muted);
-
-    }
-
-    .nav-links a:hover {
-
-      color: var(--text);
-
-    }
-
-    .lang-btn {
-
-      background: var(--card);
-
-      color: var(--text);
-
-      border: 1px solid var(--border);
-
-      padding: 7px 14px;
-
-      border-radius: 8px;
-
-      cursor: pointer;
-
-      font-size: 0.88rem;
-
-      font-weight: 600;
-
-    }
-
-    .lang-btn:hover {
-
-      border-color: var(--accent);
-
-    }
-
-    .hero {
-
-      padding: 72px 0 48px;
-
-    }
-
-    .badge {
-
-      display: inline-block;
-
-      background: rgba(56, 189, 248, 0.12);
-
-      color: var(--accent);
-
-      border: 1px solid rgba(56, 189, 248, 0.25);
-
-      padding: 5px 12px;
-
-      border-radius: 999px;
-
-      font-size: 0.85rem;
-
-      margin-bottom: 16px;
-
-    }
-
-    h1 {
-
-      font-size: clamp(2rem, 4.5vw, 3.2rem);
-
-      line-height: 1.2;
-
-      margin-bottom: 16px;
-
-    }
-
-    .hero p {
-
-      color: var(--muted);
-
-      max-width: 680px;
-
-      font-size: 1.05rem;
-
-      margin-bottom: 28px;
-
-    }
-
-    .actions {
-
-      display: flex;
-
-      gap: 12px;
-
-      flex-wrap: wrap;
-
-    }
-
-    .btn {
-
-      padding: 11px 20px;
-
-      border-radius: 10px;
-
-      font-weight: 600;
-
-      font-size: 0.95rem;
-
-      display: inline-block;
-
-      transition: 0.2s ease;
-
-    }
-
-    .btn-primary {
-
-      background: var(--accent);
-
-      color: #061018;
-
-    }
-
-    .btn-primary:hover {
-
-      filter: brightness(1.08);
-
-    }
-
-    .btn-secondary {
-
-      background: var(--card);
-
-      color: var(--text);
-
-      border: 1px solid var(--border);
-
-    }
-
-    .btn-secondary:hover {
-
-      border-color: rgba(255, 255, 255, 0.22);
-
-    }
-
-    section {
-
-      padding: 44px 0;
-
-    }
-
-    .section-title {
-
-      font-size: 1.55rem;
-
-      margin-bottom: 22px;
-
-    }
-
-    .grid {
-
-      display: grid;
-
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-
-      gap: 20px;
-
-    }
-
-    .card {
-
-      background: var(--card);
-
-      border: 1px solid var(--border);
-
-      border-radius: 16px;
-
-      padding: 20px;
-
-      display: flex;
-
-      flex-direction: column;
-
-      justify-content: space-between;
-
-      transition: 0.2s ease;
-
-    }
-
-    .card:hover {
-
-      background: var(--card-hover);
-
-      transform: translateY(-3px);
-
-    }
-
-    .card-tag {
-
-      font-size: 0.78rem;
-
-      color: var(--accent-2);
-
-      font-weight: 600;
-
-      margin-bottom: 8px;
-
-    }
-
-    .card h3 {
-
-      font-size: 1.2rem;
-
-      margin-bottom: 10px;
-
-    }
-
-    .card p {
-
-      color: var(--muted);
-
-      font-size: 0.94rem;
-
-      margin-bottom: 16px;
-
-    }
-
-    .stack {
-
-      display: flex;
-
-      flex-wrap: wrap;
-
-      gap: 8px;
-
-      margin-bottom: 18px;
-
-    }
-
-    .tag {
-
-      font-size: 0.78rem;
-
-      background: rgba(255, 255, 255, 0.05);
-
-      border: 1px solid var(--border);
-
-      padding: 4px 10px;
-
-      border-radius: 999px;
-
-      color: var(--text);
-
-    }
-
-    .card-link {
-
-      color: var(--accent);
-
-      font-weight: 600;
-
-      font-size: 0.92rem;
-
-    }
-
-    .skills-box {
-
-      display: flex;
-
-      flex-wrap: wrap;
-
-      gap: 10px;
-
-    }
-
-    .skill-item {
-
-      background: var(--card);
-
-      border: 1px solid var(--border);
-
-      padding: 10px 16px;
-
-      border-radius: 10px;
-
-      font-size: 0.92rem;
-
-    }
-
-    .contact-box {
-
-      background: var(--card);
-
-      border: 1px solid var(--border);
-
-      border-radius: 16px;
-
-      padding: 28px;
-
-      display: flex;
-
-      justify-content: space-between;
-
-      align-items: center;
-
-      gap: 20px;
-
-      flex-wrap: wrap;
-
-    }
-
-    .contact-box p {
-
-      color: var(--muted);
-
-      margin-top: 6px;
-
-    }
+   :root {
+     --bg: #0b0f17;
+     --card: #131a26;
+     --card-hover: #182233;
+     --text: #f3f6fb;
+     --muted: #9aa7bd;
+     --accent: #38bdf8;
+     --accent-2: #22c55e;
+     --border: rgba(255, 255, 255, 0.08);
+   }
+   * {
+     box-sizing: border-box;
+     margin: 0;
+     padding: 0;
+   }
+   body {
+     font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+     background: var(--bg);
+     color: var(--text);
+     line-height: 1.7;
+     padding-bottom: 60px;
+   }
+   a {
+     color: inherit;
+     text-decoration: none;
+   }
+   .container {
+     max-width: 1050px;
+     margin: 0 auto;
+     padding: 0 20px;
+   }
+   header {
+     border-bottom: 1px solid var(--border);
+     padding: 18px 0;
+     position: sticky;
+     top: 0;
+     background: rgba(11, 15, 23, 0.9);
+     backdrop-filter: blur(10px);
+     z-index: 10;
+   }
+   .nav {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     gap: 12px;
+     flex-wrap: wrap;
+   }
+   .brand {
+     font-weight: 700;
+     font-size: 1.1rem;
+     letter-spacing: 0.3px;
+   }
+   .nav-links {
+     display: flex;
+     align-items: center;
+     gap: 18px;
+     font-size: 0.95rem;
+     color: var(--muted);
+   }
+   .nav-links a:hover {
+     color: var(--text);
+   }
+   .lang-btn {
+     background: var(--card);
+     color: var(--text);
+     border: 1px solid var(--border);
+     padding: 7px 14px;
+     border-radius: 8px;
+     cursor: pointer;
+     font-size: 0.88rem;
+     font-weight: 600;
+   }
+   .lang-btn:hover {
+     border-color: var(--accent);
+   }
+   .hero {
+     padding: 72px 0 48px;
+   }
+   .badge {
+     display: inline-block;
+     background: rgba(56, 189, 248, 0.12);
+     color: var(--accent);
+     border: 1px solid rgba(56, 189, 248, 0.25);
+     padding: 5px 12px;
+     border-radius: 999px;
+     font-size: 0.85rem;
+     margin-bottom: 16px;
+   }
+   h1 {
+     font-size: clamp(2rem, 4.5vw, 3.2rem);
+     line-height: 1.2;
+     margin-bottom: 16px;
+   }
+   .hero p {
+     color: var(--muted);
+     max-width: 680px;
+     font-size: 1.05rem;
+     margin-bottom: 28px;
+   }
+   .actions {
+     display: flex;
+     gap: 12px;
+     flex-wrap: wrap;
+   }
+   .btn {
+     padding: 11px 20px;
+     border-radius: 10px;
+     font-weight: 600;
+     font-size: 0.95rem;
+     display: inline-block;
+     transition: 0.2s ease;
+   }
+   .btn-primary {
+     background: var(--accent);
+     color: #061018;
+   }
+   .btn-primary:hover {
+     filter: brightness(1.08);
+   }
+   .btn-secondary {
+     background: var(--card);
+     color: var(--text);
+     border: 1px solid var(--border);
+   }
+   .btn-secondary:hover {
+     border-color: rgba(255, 255, 255, 0.22);
+   }
+   section {
+     padding: 44px 0;
+   }
+   .section-title {
+     font-size: 1.55rem;
+     margin-bottom: 22px;
+   }
+   .grid {
+     display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+     gap: 20px;
+   }
+   .card {
+     background: var(--card);
+     border: 1px solid var(--border);
+     border-radius: 16px;
+     padding: 20px;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-between;
+     transition: 0.2s ease;
+   }
+   .card:hover {
+     background: var(--card-hover);
+     transform: translateY(-3px);
+   }
+   .card-tag {
+     font-size: 0.78rem;
+     color: var(--accent-2);
+     font-weight: 600;
+     margin-bottom: 8px;
+   }
+   .card h3 {
+     font-size: 1.2rem;
+     margin-bottom: 10px;
+   }
+   .card p {
+     color: var(--muted);
+     font-size: 0.94rem;
+     margin-bottom: 16px;
+   }
+   .stack {
+     display: flex;
+     flex-wrap: wrap;
+     gap: 8px;
+     margin-bottom: 18px;
+   }
+   .tag {
+     font-size: 0.78rem;
+     background: rgba(255, 255, 255, 0.05);
+     border: 1px solid var(--border);
+     padding: 4px 10px;
+     border-radius: 999px;
+     color: var(--text);
+   }
+   .card-link {
+     color: var(--accent);
+     font-weight: 600;
+     font-size: 0.92rem;
+   }
+   .card-link:hover {
+     text-decoration: underline;
+   }
+   .skills-box {
+     display: flex;
+     flex-wrap: wrap;
+     gap: 10px;
+   }
+   .skill-item {
+     background: var(--card);
+     border: 1px solid var(--border);
+     padding: 10px 16px;
+     border-radius: 10px;
+     font-size: 0.92rem;
+   }
+   .contact-box {
+     background: var(--card);
+     border: 1px solid var(--border);
+     border-radius: 16px;
+     padding: 28px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+     gap: 20px;
+     flex-wrap: wrap;
+   }
+   .contact-box p {
+     color: var(--muted);
+     margin-top: 6px;
+   }
 </style>
 </head>
 <body>
@@ -452,12 +241,11 @@
 <div class="badge" data-i18n="badge">مطور مشاريع ويب ومترجم</div>
 <h1 data-i18n="hero_title">أبني مواقع وتطبيقات ويب تفاعلية ومشاريع رقمية متكاملة.</h1>
 <p data-i18n="hero_desc">
-
-        أنا مجاهد حمو، أعمل على تطوير مشاريع الويب التفاعلية، وأنظمة الحجز والألعاب عبر المتصفح، إلى جانب خبرتي في الترجمة والعمل على مبادرات تعليمية ورقمية.
+       أنا مجاهد حمو، أعمل على تطوير مشاريع الويب التفاعلية، وأنظمة الحجز والألعاب عبر المتصفح، إلى جانب خبرتي في الترجمة والعمل على مبادرات تعليمية ورقمية.
 </p>
 <div class="actions">
 <a href="#projects" class="btn btn-primary" data-i18n="cta_projects">استعرض المشاريع</a>
-<a href="https://github.com/Moujahed-hammo" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="cta_github">حساب GitHub</a>
+<a href="https://github.com/Moujahed-hammo" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="cta_github">حساب GitHub</a>
 </div>
 </section>
 <section id="projects">
@@ -474,7 +262,7 @@
 <span class="tag">AI Studio</span>
 </div>
 </div>
-<a href="#" class="card-link" data-i18n="view_project">رابط المشروع قريبًا ←</a>
+<a href="https://el-hakam-party-trivia.ai.studio/" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="view_hakam">تشغيل اللعبة ←</a>
 </article>
 <article class="card">
 <div>
@@ -487,7 +275,7 @@
 <span class="tag">UI / UX</span>
 </div>
 </div>
-<a href="#" class="card-link" data-i18n="view_project">رابط المشروع قريبًا ←</a>
+<a href="https://sites.google.com/view/washinggo-jo/" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="view_washing">زيارة الموقع ←</a>
 </article>
 <article class="card">
 <div>
@@ -500,7 +288,7 @@
 <span class="tag">Bilingual</span>
 </div>
 </div>
-<a href="https://github.com/Moujahed-hammo" target="_blank" rel="noopener" class="card-link" data-i18n="more_details">عرض على GitHub ←</a>
+<a href="https://github.com/Moujahed-hammo" target="_blank" rel="noopener noreferrer" class="card-link" data-i18n="more_details">عرض على GitHub ←</a>
 </article>
 </div>
 </section>
@@ -522,166 +310,90 @@
 <h2 class="section-title" style="margin-bottom: 4px;" data-i18n="contact_title">تواصل معي</h2>
 <p data-i18n="contact_desc">متاح لمشاريع الويب، التعاون، والمبادرات الرقمية واللغوية.</p>
 </div>
-<a href="https://github.com/Moujahed-hammo" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="cta_github">حساب GitHub</a>
+<a href="https://github.com/Moujahed-hammo" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="cta_github">حساب GitHub</a>
 </div>
 </section>
 </main>
 <script>
-
-    const translations = {
-
-      ar: {
-
-        lang: "ar",
-
-        dir: "rtl",
-
-        btn: "English",
-
-        nav_projects: "المشاريع",
-
-        nav_skills: "المهارات",
-
-        nav_contact: "التواصل",
-
-        badge: "مطور مشاريع ويب ومترجم",
-
-        hero_title: "أبني مواقع وتطبيقات ويب تفاعلية ومشاريع رقمية متكاملة.",
-
-        hero_desc: "أنا مجاهد حمو، أعمل على تطوير مشاريع الويب التفاعلية، وأنظمة الحجز والألعاب عبر المتصفح، إلى جانب خبرتي في الترجمة والعمل على مبادرات تعليمية ورقمية.",
-
-        cta_projects: "استعرض المشاريع",
-
-        cta_github: "حساب GitHub",
-
-        projects_title: "أبرز المشاريع والأعمال",
-
-        p1_tag: "لعبة ويب تفاعلية",
-
-        p1_title: "لعبة الحَكَم (Al-Hakam)",
-
-        p1_desc: "لعبة أسئلة وتحديات جماعية عبر الويب تضم إنشاء الغرف وقوائم الأصدقاء وجولات تنافسية.",
-
-        p2_tag: "موقع وحجز إلكتروني",
-
-        p2_title: "Washing Go",
-
-        p2_desc: "موقع تعريفي ونظام حجز وجدولة مواعيد لخدمة غسيل السيارات المتنقلة في عمّان.",
-
-        p3_tag: "مبادرة وتوثيق ومحتوى",
-
-        p3_title: "Translation Lab & Content",
-
-        p3_desc: "مبادرة ورش عمل تطبيقية في الترجمة وتحليل النصوص، بالإضافة إلى مشاريع ومحتوى رقمي وتحريري ثنائي اللغة.",
-
-        view_project: "رابط المشروع قريبًا ←",
-
-        more_details: "عرض على GitHub ←",
-
-        skills_title: "المهارات والأدوات",
-
-        contact_title: "تواصل معي",
-
-        contact_desc: "متاح لمشاريع الويب، التعاون، والمبادرات الرقمية واللغوية."
-
-      },
-
-      en: {
-
-        lang: "en",
-
-        dir: "ltr",
-
-        btn: "العربية",
-
-        nav_projects: "Projects",
-
-        nav_skills: "Skills",
-
-        nav_contact: "Contact",
-
-        badge: "Web Project Developer & Translator",
-
-        hero_title: "Building interactive web applications and practical digital projects.",
-
-        hero_desc: "I am Moujahed Hammo, developing interactive web projects, browser games, and booking flows alongside translation and educational/digital initiatives.",
-
-        cta_projects: "Explore Projects",
-
-        cta_github: "GitHub Profile",
-
-        projects_title: "Featured Work & Projects",
-
-        p1_tag: "Interactive Web Game",
-
-        p1_title: "Al-Hakam (الحَكَم)",
-
-        p1_desc: "Multiplayer browser trivia and challenge game featuring room creation, friend lists, and competitive rounds.",
-
-        p2_tag: "Web & Booking Flow",
-
-        p2_title: "Washing Go",
-
-        p2_desc: "Service website and automated scheduling flow for mobile car washing in Amman.",
-
-        p3_tag: "Initiative & Content",
-
-        p3_title: "Translation Lab & Content",
-
-        p3_desc: "Practical translation and text-analysis workshops alongside bilingual digital and editorial projects.",
-
-        view_project: "Project link coming soon →",
-
-        more_details: "View on GitHub →",
-
-        skills_title: "Skills & Tools",
-
-        contact_title: "Get in Touch",
-
-        contact_desc: "Open to web projects, collaboration, and digital or linguistic initiatives."
-
-      }
-
-    };
-
-    let currentLang = "ar";
-
-    const toggleBtn = document.getElementById("langToggle");
-
-    function applyLanguage(lang) {
-
-      currentLang = lang;
-
-      const dict = translations[lang];
-
-      document.documentElement.lang = dict.lang;
-
-      document.documentElement.dir = dict.dir;
-
-      toggleBtn.textContent = dict.btn;
-
-      document.querySelectorAll("[data-i18n]").forEach((el) => {
-
-        const key = el.getAttribute("data-i18n");
-
-        if (dict[key]) {
-
-          el.textContent = dict[key];
-
-        }
-
-      });
-
-    }
-
-    toggleBtn.addEventListener("click", () => {
-
-      applyLanguage(currentLang === "ar" ? "en" : "ar");
-
-    });
+   const translations = {
+     ar: {
+       lang: "ar",
+       dir: "rtl",
+       btn: "English",
+       nav_projects: "المشاريع",
+       nav_skills: "المهارات",
+       nav_contact: "التواصل",
+       badge: "مطور مشاريع ويب ومترجم",
+       hero_title: "أبني مواقع وتطبيقات ويب تفاعلية ومشاريع رقمية متكاملة.",
+       hero_desc: "أنا مجاهد حمو، أعمل على تطوير مشاريع الويب التفاعلية، وأنظمة الحجز والألعاب عبر المتصفح، إلى جانب خبرتي في الترجمة والعمل على مبادرات تعليمية ورقمية.",
+       cta_projects: "استعرض المشاريع",
+       cta_github: "حساب GitHub",
+       projects_title: "أبرز المشاريع والأعمال",
+       p1_tag: "لعبة ويب تفاعلية",
+       p1_title: "لعبة الحَكَم (Al-Hakam)",
+       p1_desc: "لعبة أسئلة وتحديات جماعية عبر الويب تضم إنشاء الغرف وقوائم الأصدقاء وجولات تنافسية.",
+       p2_tag: "موقع وحجز إلكتروني",
+       p2_title: "Washing Go",
+       p2_desc: "موقع تعريفي ونظام حجز وجدولة مواعيد لخدمة غسيل السيارات المتنقلة في عمّان.",
+       p3_tag: "مبادرة وتوثيق ومحتوى",
+       p3_title: "Translation Lab & Content",
+       p3_desc: "مبادرة ورش عمل تطبيقية في الترجمة وتحليل النصوص، بالإضافة إلى مشاريع ومحتوى رقمي وتحريري ثنائي اللغة.",
+       view_hakam: "تشغيل اللعبة ←",
+       view_washing: "زيارة الموقع ←",
+       more_details: "عرض على GitHub ←",
+       skills_title: "المهارات والأدوات",
+       contact_title: "تواصل معي",
+       contact_desc: "متاح لمشاريع الويب، التعاون، والمبادرات الرقمية واللغوية."
+     },
+     en: {
+       lang: "en",
+       dir: "ltr",
+       btn: "العربية",
+       nav_projects: "Projects",
+       nav_skills: "Skills",
+       nav_contact: "Contact",
+       badge: "Web Project Developer & Translator",
+       hero_title: "Building interactive web applications and practical digital projects.",
+       hero_desc: "I am Moujahed Hammo, developing interactive web projects, browser games, and booking flows alongside translation and educational/digital initiatives.",
+       cta_projects: "Explore Projects",
+       cta_github: "GitHub Profile",
+       projects_title: "Featured Work & Projects",
+       p1_tag: "Interactive Web Game",
+       p1_title: "Al-Hakam (الحَكَم)",
+       p1_desc: "Multiplayer browser trivia and challenge game featuring room creation, friend lists, and competitive rounds.",
+       p2_tag: "Web & Booking Flow",
+       p2_title: "Washing Go",
+       p2_desc: "Service website and automated scheduling flow for mobile car washing in Amman.",
+       p3_tag: "Initiative & Content",
+       p3_title: "Translation Lab & Content",
+       p3_desc: "Practical translation and text-analysis workshops alongside bilingual digital and editorial projects.",
+       view_hakam: "Play Game →",
+       view_washing: "Visit Website →",
+       more_details: "View on GitHub →",
+       skills_title: "Skills & Tools",
+       contact_title: "Get in Touch",
+       contact_desc: "Open to web projects, collaboration, and digital or linguistic initiatives."
+     }
+   };
+   let currentLang = "ar";
+   const toggleBtn = document.getElementById("langToggle");
+   function applyLanguage(lang) {
+     currentLang = lang;
+     const dict = translations[lang];
+     document.documentElement.lang = dict.lang;
+     document.documentElement.dir = dict.dir;
+     toggleBtn.textContent = dict.btn;
+     document.querySelectorAll("[data-i18n]").forEach((el) => {
+       const key = el.getAttribute("data-i18n");
+       if (dict[key]) {
+         el.textContent = dict[key];
+       }
+     });
+   }
+   toggleBtn.addEventListener("click", () => {
+     applyLanguage(currentLang === "ar" ? "en" : "ar");
+   });
 </script>
 </body>
 </html>
-Moujahed-hammo - Overview
-GitHub is where Moujahed-hammo builds software.
  
